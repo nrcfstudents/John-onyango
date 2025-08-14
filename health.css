@@ -1,0 +1,111 @@
+.body{
+    margin: 0;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 2px solid grey;
+    padding-left: 100px;
+    padding-right: 100px;
+}
+.contact{
+display: flex;
+justify-content: space-between;
+gap: 20px;
+
+}
+
+.contact p{
+    border: 1px;color: brown;
+    margin: 0px;
+    padding: 15px;
+}
+.contact p:last-child{
+    border-right: none;
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 100px;
+    padding-right: 100px;
+}
+.nav a{
+margin: 0 10px;
+color: black;
+text-decoration: none;
+}
+.appointment-btn{
+    color: white;
+    background-color: green;
+    padding: 10px;
+    border-radius: 5px;
+}
+.hero{
+    align-items: center;
+    background: url('slider3.jpg')center/cover no-repeat;
+    background-color:pink;
+    height: 400px;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    color: white;
+}
+.hero h1{
+    font-size: 48px;
+}
+.read{
+    background: blue;
+    text-decoration: none;
+    color: white;
+    padding: 12px;
+    border-radius: 5px;
+}
+.about-section{
+    padding: 100px;
+    display: flex;
+    justify-content: space-between;
+    background: #f3f3f3;
+}
+.about-image img{
+    height: 400px; 
+    width: 600px;
+}
+.doctor-image img{
+    border-radius: 50%;
+    width: 60px;
+}
+.doctor-image{
+    display: flex;
+    gap: 15px;
+}
+.about-text h2{
+    font-size: 42px
+}
+.about-text p{
+    font-size: 13px;
+}
+.doctors h2{
+    font-size: 36px;
+}
+.all-doctors{
+    display: flex;
+    gap: 30px;
+}
+.doctors-card{
+   min-height: 500px;
+   background-color: grey;
+}
+.doctors-card img{
+    width: 100%;
+}
+.doctors-card:hover{
+    transform: translateY(-5px);
+}
+.doctors-card h3,.doctor-card P{
+padding-left: 30px;
+}
+.doctors-card class hr{
+    margin-right: 30px;
+    margin-right: 30px;
+}
